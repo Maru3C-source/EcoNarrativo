@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>イースター メキシコの場合 — Eco Narrativo | Maru 3C</title>
+<style>
+:root{
+  --bg:#f0f2f5;--card:#fff;--card2:#eef2f7;
+  --teal:#4ecdc4;--gold:#f5a623;--navy:#0f3460;--navy-d:#1a1a2e;
+  --ink:#111;--border:rgba(0,0,0,0.09);
+  --green:#1a8a7a;--orange:#e07b20;--red:#c0392b;
+  --pur:#6c3fc5;--pur-a:rgba(108,63,197,0.10);
+  --r:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
+body{font-family:-apple-system,"Hiragino Sans","Meiryo","Noto Sans JP",sans-serif;
+  background:var(--bg);color:var(--ink);min-height:100vh;
+  padding-bottom:max(80px,calc(env(safe-area-inset-bottom,0px)+64px));
+  overflow-x:hidden;font-size:16px;}
+
+header{background:linear-gradient(135deg,#1a1a2e 0%,#16213e 55%,#0f3460 100%);
+  padding:clamp(22px,5vw,38px) clamp(16px,4vw,28px) clamp(18px,4vw,30px);
+  text-align:center;position:relative;overflow:hidden;
+  box-shadow:0 4px 32px rgba(15,52,96,0.55);}
+header::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse at 25% 60%,rgba(78,205,196,0.14) 0%,transparent 65%),
+             radial-gradient(ellipse at 80% 20%,rgba(245,166,35,0.12) 0%,transparent 55%);}
+.hbadge{display:inline-block;font-size:.6rem;font-weight:800;letter-spacing:3px;
+  text-transform:uppercase;color:var(--teal);background:rgba(78,205,196,0.13);
+  border:1px solid rgba(78,205,196,0.5);border-radius:20px;padding:4px 14px;margin-bottom:10px;}
+header h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  font-size:clamp(1.1rem,4vw,1.6rem);font-weight:700;color:#fff;margin-bottom:5px;line-height:1.4;}
+.hsub{font-size:.78rem;color:var(--teal);margin-bottom:3px;}
+.hes{font-size:.9rem;font-weight:700;color:var(--gold);}
+.hdesc{margin-top:11px;font-size:.73rem;color:rgba(255,255,255,0.45);
+  max-width:420px;margin-left:auto;margin-right:auto;line-height:1.7;}
+
+.pw{max-width:900px;margin:16px auto 0;padding:0 clamp(12px,4vw,20px);}
+.pt{height:4px;background:rgba(0,0,0,0.08);border-radius:99px;overflow:hidden;}
+.pf{height:100%;background:linear-gradient(90deg,var(--teal),var(--gold));
+  border-radius:99px;transition:width .5s cubic-bezier(.4,0,.2,1);width:0%;}
+.pl{display:flex;justify-content:space-between;font-size:.67rem;font-weight:700;color:#999;margin-top:5px;}
+
+.wrap{max-width:900px;margin:14px auto 0;padding:0 clamp(10px,3vw,16px);
+  display:flex;flex-direction:column;gap:16px;}
+
+/* SCENE CARD */
+.sc{background:var(--card);border-radius:var(--r);border:1px solid var(--border);
+  overflow:hidden;box-shadow:0 2px 18px rgba(0,0,0,0.07);
+  transition:box-shadow .25s,opacity .3s,transform .3s;}
+.sc.active{box-shadow:0 5px 28px rgba(78,205,196,0.18);}
+.sc.locked{opacity:.35;pointer-events:none;transform:scale(.985);}
+.sc.unlocking{animation:pop .45s cubic-bezier(.34,1.56,.64,1) forwards;}
+@keyframes pop{0%{opacity:.35;transform:scale(.97);}60%{opacity:1;transform:scale(1.02);}100%{opacity:1;transform:scale(1);}}
+.sc.done .sc-head::after{content:"✓";width:24px;height:24px;background:var(--teal);
+  color:#fff;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
+  font-size:.75rem;font-weight:900;margin-left:auto;flex-shrink:0;}
+
+/* ILLUSTRATION */
+.illus{width:100%;display:block;background:var(--card2);}
+
+/* SCENE HEAD */
+.sc-head{padding:12px clamp(14px,4vw,22px) 10px;border-bottom:1px solid var(--border);
+  background:linear-gradient(90deg,rgba(78,205,196,0.07),transparent);
+  display:flex;align-items:flex-start;gap:12px;}
+.sc-num{flex-shrink:0;font-size:.6rem;font-weight:900;color:#fff;
+  background:var(--teal);border-radius:20px;padding:3px 11px;letter-spacing:1px;margin-top:2px;}
+.sc-cue{font-style:italic;font-size:.9rem;font-weight:700;color:var(--green);
+  line-height:1.7;flex:1;font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;}
+
+/* VOCAB */
+.vr{padding:9px clamp(12px,3vw,18px);display:flex;flex-wrap:wrap;gap:6px;
+  border-bottom:1px solid var(--border);
+  background:linear-gradient(180deg,var(--pur-a) 0%,transparent 100%);}
+.vc{display:inline-flex;flex-direction:column;align-items:center;
+  background:var(--pur-a);border:1px solid rgba(108,63,197,0.16);
+  border-radius:10px;padding:5px 10px;gap:1px;}
+.vj{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  font-size:.85rem;font-weight:700;color:var(--pur);}
+.vj ruby rt{font-size:.46em;color:rgba(108,63,197,.5);font-family:-apple-system,sans-serif;font-weight:400;}
+.ve{font-size:.58rem;color:#888;font-weight:600;}
+
+/* PRODUCTION */
+.pa{padding:13px clamp(12px,3vw,18px) 16px;}
+.plbl{font-size:.66rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#aaa;margin-bottom:4px;}
+.phint{font-size:.7rem;color:#bbb;font-style:italic;margin-bottom:9px;line-height:1.5;}
+textarea.pi{width:100%;min-height:70px;border:2px solid rgba(108,63,197,.2);
+  border-radius:12px;padding:11px 13px;
+  font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  font-size:1rem;color:var(--ink);background:var(--card2);resize:vertical;outline:none;
+  transition:border-color .2s,box-shadow .2s;line-height:2;
+  -webkit-appearance:none;appearance:none;}
+textarea.pi:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(78,205,196,.1);}
+textarea.pi::placeholder{color:#ccc;}
+.br{display:flex;gap:8px;margin-top:11px;}
+.bck{flex:1;background:var(--teal);color:#fff;border:none;border-radius:12px;
+  padding:13px 16px;font-size:.84rem;font-weight:800;cursor:pointer;
+  transition:opacity .15s,transform .1s;-webkit-appearance:none;appearance:none;}
+.bck:active{transform:scale(.97);}
+.bck:disabled{opacity:.32;cursor:not-allowed;}
+.bsk{background:transparent;color:#bbb;border:1.5px solid var(--border);
+  border-radius:12px;padding:13px 13px;font-size:.76rem;font-weight:700;
+  cursor:pointer;-webkit-appearance:none;appearance:none;}
+
+/* COMPARE PANEL */
+.cp{display:none;margin-top:13px;border-radius:13px;overflow:hidden;border:1.5px solid var(--border);}
+.cp.on{display:block;animation:sd .3s ease;}
+@keyframes sd{from{opacity:0;transform:translateY(-8px);}to{opacity:1;transform:translateY(0);}}
+.cr{display:grid;grid-template-columns:1fr 1fr;}
+@media(max-width:460px){.cr{grid-template-columns:1fr;}}
+.cc{padding:12px clamp(12px,3vw,16px);}
+.cy{background:var(--card2);border-right:1px solid var(--border);}
+.cs{background:var(--card);}
+@media(max-width:460px){.cy{border-right:none;border-bottom:1px solid var(--border);}}
+.ct{font-size:.58rem;font-weight:900;letter-spacing:2px;text-transform:uppercase;margin-bottom:6px;}
+.cty{color:var(--pur);}.cts{color:var(--teal);}
+.cx{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  font-size:.92rem;line-height:2.3;color:var(--ink);}
+.cx ruby rt{font-size:.45em;color:#888;font-family:-apple-system,sans-serif;}
+.ll{font-size:.7rem;color:var(--orange);font-style:italic;line-height:1.6;
+  padding:8px clamp(12px,3vw,16px) 10px;
+  border-top:1px dashed rgba(224,123,32,.2);background:rgba(224,123,32,.03);}
+
+/* MIRROR */
+.mr{display:none;margin-top:11px;border-radius:12px;overflow:hidden;
+  border:1.5px solid rgba(78,205,196,.2);background:var(--card2);}
+.mr.on{display:block;animation:sd .3s ease;}
+.mh{padding:8px 14px;background:linear-gradient(90deg,rgba(78,205,196,.08),transparent);
+  border-bottom:1px solid rgba(78,205,196,.12);
+  font-size:.58rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--teal);}
+.mb{padding:12px clamp(11px,3vw,15px);display:flex;flex-direction:column;gap:8px;}
+.ml{font-size:.58rem;font-weight:900;letter-spacing:1.5px;text-transform:uppercase;color:#bbb;}
+.mv{font-size:.84rem;line-height:1.7;color:var(--ink);}
+.mv.it{font-style:italic;color:var(--green);}
+.mv.jp{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:.9rem;line-height:2.1;color:var(--teal);}
+.md{height:1px;background:rgba(78,205,196,.1);}
+.mq{font-size:.78rem;color:var(--orange);font-weight:700;padding:9px 12px;
+  background:rgba(245,166,35,.06);border-radius:8px;border-left:3px solid var(--gold);line-height:1.6;}
+.mok{font-size:.72rem;color:var(--green);font-weight:700;}
+
+.bn{width:100%;background:linear-gradient(135deg,var(--teal),#38b2ac);color:#fff;
+  border:none;border-radius:12px;padding:13px;font-size:.85rem;font-weight:800;
+  cursor:pointer;margin-top:11px;display:none;transition:transform .1s;
+  -webkit-appearance:none;appearance:none;}
+.bn.on{display:block;}
+.bn:active{transform:scale(.98);}
+
+/* FINAL */
+.fc{background:linear-gradient(135deg,#1a1a2e,#16213e,#0f3460);border-radius:var(--r);
+  padding:clamp(22px,5vw,38px) clamp(16px,4vw,26px);text-align:center;color:#fff;
+  display:none;box-shadow:0 8px 48px rgba(15,52,96,.4);}
+.fc.on{display:block;animation:fu .5s ease;}
+@keyframes fu{from{opacity:0;transform:translateY(16px);}to{opacity:1;transform:translateY(0);}}
+.fb{display:inline-block;font-size:.58rem;font-weight:800;letter-spacing:3px;text-transform:uppercase;
+  color:var(--teal);background:rgba(78,205,196,.13);border:1px solid rgba(78,205,196,.4);
+  border-radius:20px;padding:4px 14px;margin-bottom:14px;}
+.fk{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  font-size:clamp(1.8rem,6vw,2.8rem);margin-bottom:6px;}
+.ft{font-size:.95rem;font-weight:700;color:var(--gold);margin-bottom:9px;}
+.fd{font-size:.8rem;color:rgba(255,255,255,.55);line-height:1.8;max-width:400px;margin:0 auto 20px;}
+.fs{display:flex;justify-content:center;gap:clamp(18px,5vw,34px);margin-bottom:20px;}
+.fi{display:flex;flex-direction:column;align-items:center;gap:3px;}
+.fn{font-size:1.6rem;font-weight:900;color:var(--teal);}
+.fl{font-size:.58rem;font-weight:700;color:rgba(255,255,255,.32);letter-spacing:1px;text-transform:uppercase;}
+.brs{background:transparent;color:rgba(255,255,255,.42);border:1.5px solid rgba(255,255,255,.16);
+  border-radius:12px;padding:10px 20px;font-size:.75rem;font-weight:700;cursor:pointer;-webkit-appearance:none;}
+
+.nav{position:fixed;bottom:0;left:0;right:0;z-index:100;background:rgba(26,26,46,.97);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-top:1px solid rgba(255,255,255,.07);
+  padding:8px 16px max(8px,env(safe-area-inset-bottom,8px));
+  display:flex;align-items:center;justify-content:center;gap:4px;flex-wrap:wrap;}
+.nd{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.18);transition:all .2s;cursor:pointer;}
+.nd.ok{background:var(--teal);}
+.nd.now{background:#fff;width:16px;border-radius:3px;}
+.nlb{font-size:.62rem;font-weight:700;color:rgba(255,255,255,.32);margin-left:6px;letter-spacing:1px;}
+@media(max-width:600px){.cx{font-size:.85rem;}}
+@media print{.nav{display:none!important;}body{padding:0!important;}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="hbadge">Método Maru 3C · Eco Narrativo · Cultura</div>
+  <h1>イースター　メキシコの<ruby>場合<rt>ばあい</rt></ruby></h1>
+  <div class="hsub">Cultura · Testimonio personal</div>
+  <div class="hes">Semana Santa en México</div>
+  <div class="hdesc">Lee la pista en español → escribe la escena en japonés → compara con el texto original.</div>
+</header>
+
+<div class="pw">
+  <div class="pt"><div class="pf" id="pf"></div></div>
+  <div class="pl"><span id="ptx">Escena 0 de 12</span><span id="ppc">0%</span></div>
+</div>
+
+<main class="wrap" id="main">
+
+<!-- §1 -->
+<div class="sc active" id="c0">
+  <canvas class="illus" id="cv0" width="800" height="180"></canvas>
+  <div class="sc-head">
+    <div class="sc-num">§1</div>
+    <div class="sc-cue">「 En México, durante la época de Pascua alrededor de abril, los jóvenes de entre 12 y 18 años van a un retiro espiritual para encontrar a Dios. 」</div>
+  </div>
+  <div class="vr">
+    <div class="vc"><div class="vj">イースター</div><div class="ve">Semana Santa, Pascua</div></div>
+    <div class="vc"><div class="vj"><ruby>4月<rt>しがつ</rt></ruby>ごろ</div><div class="ve">alrededor de abril</div></div>
+    <div class="vc"><div class="vj"><ruby>若者<rt>わかもの</rt></ruby>たち</div><div class="ve">jóvenes</div></div>
+    <div class="vc"><div class="vj"><ruby>修行<rt>しゅぎょう</rt></ruby>（リトリート）</div><div class="ve">retiro espiritual</div></div>
+    <div class="vc"><div class="vj"><ruby>神様<rt>かみさま</rt></ruby>を<ruby>見<rt>み</rt></ruby>つける</div><div class="ve">encontrar a Dios</div></div>
+  </div>
+  <div class="pa">
+    <div class="plbl">✍ Tu versión en japonés</div>
+    <div class="phint">Quién, cuándo, dónde, para qué — registro coloquial (んだ).</div>
+    <textarea class="pi" id="i0" placeholder="メキシコでは4月ごろの…" rows="3" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
+    <div class="br"><button class="bck" onclick="rev(0)">Comparar con el texto →</button><button class="bsk" onclick="skip(0)">Ver directamente</button></div>
+    <div class="cp" id="p0">
+      <div class="cr">
+        <div class="cc cy"><div class="ct cty">TÚ ESCRIBISTE</div><div class="cx" id="y0">—</div></div>
+        <div class="cc cs"><div class="ct cts">EL TEXTO DICE</div>
+          <div class="cx">メキシコでは<ruby>4月<rt>しがつ</rt></ruby>ごろのイースターの<ruby>時期<rt>じき</rt></ruby>に、12<ruby>歳<rt>さい</rt></ruby>から18<ruby>歳<rt>さい</rt></ruby>の<ruby>若者<rt>わかもの</rt></ruby>たちが<ruby>神様<rt>かみさま</rt></ruby>を<ruby>見<rt>み</rt></ruby>つけるための<ruby>修行<rt>しゅぎょう</rt></ruby>（リトリート）に<ruby>行<rt>い</rt></ruby>くんだ。</div>
+        </div>
+      </div>
+      <div class="ll">↳ México-en, abril-alrededor de Pascua de época-en, 12-años de 18-años de jóvenes-que Dios encontrar para retiro-a van.</div>
+      <div class="mr" id="m0"></div><button class="bn" id="n0" onclick="nxt(0)">Siguiente →</button>
+    </div>
+  </div>
+</div>
+
+<!-- §2 -->
+<div class="sc locked" id="c1">
+  <canvas class="illus" id="cv1" width="800" height="180"></canvas>
+  <div class="sc-head">
+    <div class="sc-num">§2</div>
+    <div class="sc-cue">「 Durante esas dos noches y tres días, recrean el "Vía Crucis" en el patio del colegio donde se quedan. 」</div>
+  </div>
+  <div class="vr">
+    <div class="vc"><div class="vj">2<ruby>泊<rt>はく</rt></ruby>3<ruby>日<rt>みっか</rt></ruby></div><div class="ve">dos noches, tres días</div></div>
+    <div class="vc"><div class="vj"><ruby>学校<rt>がっこう</rt></ruby>の<ruby>中庭<rt>なかにわ</rt></ruby></div><div class="ve">patio del colegio</div></div>
+    <div class="vc"><div class="vj"><ruby>十字架<rt>じゅうじか</rt></ruby>の<ruby>道行<rt>みちゆき</rt></ruby></div><div class="ve">Vía Crucis</div></div>
+    <div class="vc"><div class="vj"><ruby>再現<rt>さいげん</rt></ruby>する</div><div class="ve">recrear</div></div>
+  </div>
+  <div class="pa">
+    <div class="plbl">✍ Tu versión en japonés</div>
+    <div class="phint">Duración + lugar + qué hacen (んだよね).</div>
+    <textarea class="pi" id="i1" placeholder="2泊3日で過ごす…" rows="3" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
+    <div class="br"><button class="bck" onclick="rev(1)">Comparar con el texto →</button><button class="bsk" onclick="skip(1)">Ver directamente</button></div>
+    <div class="cp" id="p1">
+      <div class="cr">
+        <div class="cc cy"><div class="ct cty">TÚ ESCRIBISTE</div><div class="cx" id="y1">—</div></div>
+        <div class="cc cs"><div class="ct cts">EL TEXTO DICE</div>
+          <div class="cx">2<ruby>泊<rt>はく</rt></ruby>3<ruby>日<rt>みっか</rt></ruby>で<ruby>過<rt>す</rt></ruby>ごす<ruby>学校<rt>がっこう</rt></ruby>の<ruby>中庭<rt>なかにわ</rt></ruby>で「<ruby>十字架<rt>じゅうじか</rt></ruby>の<ruby>道行<rt>みちゆき</rt></ruby>」を<ruby>再現<rt>さいげん</rt></ruby>するんだよね。</div>
+        </div>
+      </div>
+      <div class="ll">↳ Dos-noches tres-días pasar escuela de patio-en "cruz de camino" recrear-hacen.</div>
+      <div class="mr" id="m1"></div><button class="bn" id="n1" onclick="nxt(1)">Siguiente →</button>
+    </div>
+  </div>
+</div>
+
+<!-- §3 -->
+<div class="sc locked" id="c2">
+  <canvas class="illus" id="cv2" width="800" height="180"></canvas>
+  <div class="sc-head">
+    <div class="sc-num">§3</div>
+    <div class="sc-cue">「 En ese momento se quitan la camisa, los zapatos y los calcetines, y se arremancan un poco el pantalón. 」</div>
+  </div>
+  <div class="vr">
+    <div class="vc"><div class="vj">シャツ・<ruby>靴<rt>くつ</rt></ruby>・<ruby>靴下<rt>くつした</rt></ruby></div><div class="ve">camisa, zapatos, calcetines</div></div>
+    <div class="vc"><div class="vj"><ruby>脱<rt>ぬ</rt></ruby>ぐ</div><div class="ve">quitarse</div></div>
+    <div class="vc"><div class="vj">ズボンの<ruby>裾<rt>すそ</rt></ruby></div><div class="ve">dobladillo del pantalón</div></div>
+    <div class="vc"><div class="vj"><ruby>捲<rt>まく</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げる</div><div class="ve">arremangar</div></div>
+  </div>
+  <div class="pa">
+    <div class="plbl">✍ Tu versión en japonés</div>
+    <div class="phint">Lista de ropa que se quitan + el pantalón arremangado (んだ).</div>
+    <textarea class="pi" id="i2" placeholder="その時はシャツも靴も…" rows="3" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
+    <div class="br"><button class="bck" onclick="rev(2)">Comparar con el texto →</button><button class="bsk" onclick="skip(2)">Ver directamente</button></div>
+    <div class="cp" id="p2">
+      <div class="cr">
+        <div class="cc cy"><div class="ct cty">TÚ ESCRIBISTE</div><div class="cx" id="y2">—</div></div>
+        <div class="cc cs"><div class="ct cts">EL TEXTO DICE</div>
+          <div class="cx">その<ruby>時<rt>とき</rt></ruby>はシャツも<ruby>靴<rt>くつ</rt></ruby>も<ruby>靴下<rt>くつした</rt></ruby>も<ruby>脱<rt>ぬ</rt></ruby>いで、ズボンの<ruby>裾<rt>すそ</rt></ruby>をちょっと<ruby>捲<rt>まく</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げるんだ。</div>
+        </div>
+      </div>
+      <div class="ll">↳ Ese-momento camisa-también zapatos-también calcetines-también quitarse, pantalón de dobladillo un-poco arremangar.</div>
+      <div class="mr" id="m2"></div><button class="bn" id="n2" onclick="nxt(2)">Siguiente →</button>
+    </div>
+  </div>
+</div>
+
+<!-- §4 -->
+<div class="sc locked" id="c3">
+  <canvas class="illus" id="cv3" width="800" height="180"></canvas>
+  <div class="sc-head">
+    <div class="sc-num">§4</div>
+    <div class="sc-cue">「 Aunque el suelo esté hirviendo, caminan por el patio tal como están. 」</div>
+  </div>
+  <div class="vr">
+    <div class="vc"><div class="vj"><ruby>地面<rt>じめん</rt></ruby>が<ruby>焼<rt>や</rt></ruby>ける</div><div class="ve">el suelo quema</div></div>
+    <div class="vc"><div class="vj">そのままの<ruby>姿<rt>すがた</rt></ruby>で</div><div class="ve">tal como están</div></div>
+    <div class="vc"><div class="vj"><ruby>校庭<rt>こうてい</rt></ruby>を<ruby>歩<rt>ある</rt></ruby>き<ruby>回<rt>まわ</rt></ruby>る</div><div class="ve">caminar por el patio</div></div>
+    <div class="vc"><div class="vj">〜ほど〜ても</div><div class="ve">aunque〜 tanto que〜</div></div>
+  </div>
+  <div class="pa">
+    <div class="plbl">✍ Tu versión en japonés</div>
+    <div class="phint">Contraste: calor extremo + acción — ほど〜ても (んだよ).</div>
+    <textarea class="pi" id="i3" placeholder="地面が焼けるほど…" rows="3" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
+    <div class="br"><button class="bck" onclick="rev(3)">Comparar con el texto →</button><button class="bsk" onclick="skip(3)">Ver directamente</button></div>
+    <div class="cp" id="p3">
+      <div class="cr">
+        <div class="cc cy"><div class="ct cty">TÚ ESCRIBISTE</div><div class="cx" id="y3">—</div></div>
+        <div class="cc cs"><div class="ct cts">EL TEXTO DICE</div>
+          <div class="cx"><ruby>地面<rt>じめん</rt></ruby>が<ruby>焼<rt>や</rt></ruby>けるほど<ruby>熱<rt>あつ</rt></ruby>くても、そのままの<ruby>姿<rt>すがた</rt></ruby>で<ruby>校庭<rt>こうてい</rt></ruby>を<ruby>歩<rt>ある</rt></ruby>き<ruby>回<rt>まわ</rt></ruby>るんだよ。</div>
+        </div>
+      </div>
+      <div class="ll">↳ Suelo quema-tanto caliente-aunque, tal-como-está patio caminar-por.</div>
+      <div class="mr" id="m3"></div><button class="bn" id="n3" onclick="nxt(3)">Siguiente →</button>
+    </div>
+  </div>
+</div>
+
+<!-- §5 -->
+<div class="sc locked" id="c4">
+  <canvas class="illus" id="cv4" width="800" height="180"></canvas>
+  <div class="sc-head">
+    <div class="sc-num">§5</div>
+    <div class="sc-cue">「 Esto es para que ellos también experimenten en carne propia el sufrimiento que Jesús vivió antes de ser crucificado. 」</div>
+  </div>
+  <div class="vr">
+    <div class="vc"><div class="vj"><ruby>磔<rt>はりつけ</rt></ruby>にされる</div><div class="ve">ser crucificado</div></div>
+    <div class="vc"><div class="vj"><ruby>味<rt>あじ</rt></ruby>わった<ruby>苦<rt>くる</rt></ruby>しみ</div><div class="ve">sufrimiento que vivió</div></div>
+    <div class="vc"><div class="vj"><ruby>体験<rt>たいけん</rt></ruby>する</div><div class="ve">experimentar</div></div>
+    <div class="vc"><div class="vj">〜ためなんだ</div><div class="ve">es para (explicación)</div></div>
+  </div>
+  <div class="pa">
+    <div class="plbl">✍ Tu versión en japonés</div>
+    <div class="phint">El propósito del retiro — ためなんだ como cierre explicativo.</div>
+    <textarea class="pi" id="i4" placeholder="これは、イエスが…" rows="3" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
+    <div class="br"><button class="bck" onclick="rev(4)">Comparar con el texto →</button><button class="bsk" onclick="skip(4)">Ver directamente</button></div>
+    <div class="cp" id="p4">
+      <div class="cr">
+        <div class="cc cy"><div class="ct cty">TÚ ESCRIBISTE</div><div class="cx" id="y4">—</div></div>
+        <div class="cc cs"><div class="ct cts">EL TEXTO DICE</div>
+          <div class="cx">これは、イエスが<ruby>磔<rt>はりつけ</rt></ruby>にされるまでに<ruby>味<rt>あじ</rt></ruby>わった<ruby>苦<rt>くる</rt></ruby>しみを、<ruby>自分<rt>じぶん</rt></ruby>たちも<ruby>体験<rt>たいけん</rt></ruby>するためなんだ。</div>
+        </div>
+      </div>
+      <div class="ll">↳ Esto-es, Jesús crucificado hasta sufrió sufrimiento, ellos-también experimentar para-es.</div>
+      <div class="mr" id="m4"></div><button class="bn" id="n4" onclick="nxt(4)">Siguiente →</button>
+    </div>
+  </div>
+</div>
+
+<!-- §6 -->
+<div class="sc locked" id="c5">
+  <canvas class="illus" id="cv5" width="800" height="180"></canvas>
+  <div class="sc-head">
+    <div class="sc-num">§6</div>
+    <div class="sc-cue">「 También recrean la escena en la que Jesús cae 13 veces. 」</div>
+  </div>
+  <div class="vr">
+    <div class="vc"><div class="vj">13<ruby>回<rt>かい</rt></ruby></div><div class="ve">13 veces</div></div>
+    <div class="vc"><div class="vj"><ruby>崩<rt>くず</rt></ruby>れ<ruby>落<rt>お</rt></ruby>ちる</div><div class="ve">derrumbarse, caer</div></div>
+    <div class="vc"><div class="vj"><ruby>場面<rt>ばめん</rt></ruby></div><div class="ve">escena</div></div>
+    <div class="vc"><div class="vj"><ruby>再現<rt>さいげん</rt></ruby>する</div><div class="ve">recrear</div></div>
+  </div>
+  <div class="pa">
+    <div class="plbl">✍ Tu versión en japonés</div>
+    <div class="phint">Escena específica — número + acción + 再現 (んだ).</div>
+    <textarea class="pi" id="i5" placeholder="イエスが13回崩れ落ちた…" rows="3" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
+    <div class="br"><button class="bck" onclick="rev(5)">Comparar con el texto →</button><button class="bsk" onclick="skip(5)">Ver directamente</button></div>
+    <div class="cp" id="p5">
+      <div class="cr">
+        <div class="cc cy"><div class="ct cty">TÚ ESCRIBISTE</div><div class="cx" id="y5">—</div></div>
+        <div class="cc cs"><div class="ct cts">EL TEXTO DICE</div>
+          <div class="cx">イエスが13<ruby>回<rt>かい</rt></ruby><ruby>崩<rt>くず</rt></ruby>れ<ruby>落<rt>お</rt></ruby>ちた<ruby>場面<rt>ばめん</rt></ruby>も<ruby>再現<rt>さいげん</rt></ruby>するんだ。</div>
+        </div>
+      </div>
+      <div class="ll">↳ Jesús 13-veces derrumbó escena también recrean.</div>
+      <div class="mr" id="m5"></div><button class="bn" id="n5" onclick="nxt(5)">Siguiente →</button>
+    </div>
+  </div>
+</div>
+
+<!-- §7 -->
+<div class="sc locked" id="c6">
+  <canvas class="illus" id="cv6" width="800" height="180"></canvas>
+  <div class="sc-head">
+    <div class="sc-num">§7</div>
+    <div class="sc-cue">「 Se acuestan boca abajo en el suelo caliente, se detienen cada vez que caen y rezan el rosario durante varios minutos. 」</div>
+  </div>
+  <div class="vr">
+    <div class="vc"><div class="vj"><ruby>うつ伏<rt>ぶ</rt></ruby>せになる</div><div class="ve">acostarse boca abajo</div></div>
+    <div class="vc"><div class="vj"><ruby>倒<rt>たお</rt></ruby>れる<ruby>度<rt>たび</rt></ruby>に</div><div class="ve">cada vez que cae</div></div>
+    <div class="vc"><div class="vj">ロザリオの<ruby>祈<rt>いの</rt></ruby>り</div><div class="ve">rezo del rosario</div></div>
+    <div class="vc"><div class="vj"><ruby>数分間<rt>すうふんかん</rt></ruby></div><div class="ve">varios minutos</div></div>
+    <div class="vc"><div class="vj"><ruby>捧<rt>ささ</rt></ruby>げる</div><div class="ve">elevar, ofrecer (rezar)</div></div>
+  </div>
+  <div class="pa">
+    <div class="plbl">✍ Tu versión en japonés</div>
+    <div class="phint">Tres acciones encadenadas — んだよね al cierre.</div>
+    <textarea class="pi" id="i6" placeholder="熱い地面にうつ伏せになって…" rows="3" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
+    <div class="br"><button class="bck" onclick="rev(6)">Comparar con el texto →</button><button class="bsk" onclick="skip(6)">Ver directamente</button></div>
+    <div class="cp" id="p6">
+      <div class="cr">
+        <div class="cc cy"><div class="ct cty">TÚ ESCRIBISTE</div><div class="cx" id="y6">—</div></div>
+        <div class="cc cs"><div class="ct cts">EL TEXTO DICE</div>
+          <div class="cx"><ruby>熱<rt>あつ</rt></ruby>い<ruby>地面<rt>じめん</rt></ruby>に<ruby>うつ伏<rt>ぶ</rt></ruby>せになって、<ruby>倒<rt>たお</rt></ruby>れる<ruby>度<rt>たび</rt></ruby>に<ruby>立<rt>た</rt></ruby>ち<ruby>止<rt>と</rt></ruby>まって、<ruby>数分間<rt>すうふんかん</rt></ruby>ロザリオの<ruby>祈<rt>いの</rt></ruby>りを<ruby>捧<rt>ささ</rt></ruby>げるんだよね。</div>
+        </div>
+      </div>
+      <div class="ll">↳ Caliente suelo-en boca-abajo-se-ponen, caer cada-vez-que detenerse, varios-minutos rosario de rezo elevan.</div>
+      <div class="mr" id="m6"></div><button class="bn" id="n6" onclick="nxt(6)">Siguiente →</button>
+    </div>
+  </div>
+</div>
+
+<!-- §8 -->
+<div class="sc locked" id="c7">
+  <canvas class="illus" id="cv7" width="800" height="180"></canvas>
+  <div class="sc-head">
+    <div class="sc-num">§8</div>
+    <div class="sc-cue">「 Puede sonar como un castigo, pero a mí, que estaba en plena etapa de rebeldía en la secundaria, me sirvió de verdad. 」</div>
+  </div>
+  <div class="vr">
+    <div class="vc"><div class="vj"><ruby>罰<rt>ばつ</rt></ruby>みたいに<ruby>聞<rt>き</rt></ruby>こえる</div><div class="ve">sonar como un castigo</div></div>
+    <div class="vc"><div class="vj"><ruby>反抗期<rt>はんこうき</rt></ruby></div><div class="ve">etapa de rebeldía</div></div>
+    <div class="vc"><div class="vj">ガチで</div><div class="ve">de verdad, en serio</div></div>
+    <div class="vc"><div class="vj">ためになった</div><div class="ve">me sirvió mucho</div></div>
+  </div>
+  <div class="pa">
+    <div class="plbl">✍ Tu versión en japonés</div>
+    <div class="phint">けど para el contraste + testimonio personal — ガチで ためになったんだ.</div>
+    <textarea class="pi" id="i7" placeholder="罰みたいに聞こえるけど…" rows="3" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
+    <div class="br"><button class="bck" onclick="rev(7)">Comparar con el texto →</button><button class="bsk" onclick="skip(7)">Ver directamente</button></div>
+    <div class="cp" id="p7">
+      <div class="cr">
+        <div class="cc cy"><div class="ct cty">TÚ ESCRIBISTE</div><div class="cx" id="y7">—</div></div>
+        <div class="cc cs"><div class="ct cts">EL TEXTO DICE</div>
+          <div class="cx"><ruby>罰<rt>ばつ</rt></ruby>みたいに<ruby>聞<rt>き</rt></ruby>こえるけど、<ruby>中学<rt>ちゅうがく</rt></ruby>の<ruby>頃<rt>ごろ</rt></ruby>の<ruby>反抗期<rt>はんこうき</rt></ruby>だった<ruby>私<rt>わたし</rt></ruby>には、ガチでためになったんだ。</div>
+        </div>
+      </div>
+      <div class="ll">↳ Castigo-como sonar-aunque, secundaria de época de rebelde era yo-a, en-serio útil-fue.</div>
+      <div class="mr" id="m7"></div><button class="bn" id="n7" onclick="nxt(7)">Siguiente →</button>
+    </div>
+  </div>
+</div>
+
+<!-- §9 -->
+<div class="sc locked" id="c8">
+  <canvas class="illus" id="cv8" width="800" height="180"></canvas>
+  <div class="sc-head">
+    <div class="sc-num">§9</div>
+    <div class="sc-cue">「 Después de eso comienza la Cuaresma, el período de ayuno de 40 días. 」</div>
+  </div>
+  <div class="vr">
+    <div class="vc"><div class="vj">その<ruby>後<rt>ご</rt></ruby></div><div class="ve">después de eso</div></div>
+    <div class="vc"><div class="vj">レント（<ruby>四旬節<rt>しじゅんせつ</rt></ruby>）</div><div class="ve">Cuaresma</div></div>
+    <div class="vc"><div class="vj">40<ruby>日間<rt>にちかん</rt></ruby>の<ruby>断食<rt>だんじき</rt></ruby></div><div class="ve">ayuno de 40 días</div></div>
+    <div class="vc"><div class="vj"><ruby>始<rt>はじ</rt></ruby>まる</div><div class="ve">empezar</div></div>
+  </div>
+  <div class="pa">
+    <div class="plbl">✍ Tu versión en japonés</div>
+    <div class="phint">Transición temporal — その後は + lo que comienza (んだ).</div>
+    <textarea class="pi" id="i8" placeholder="その後は、40日間の…" rows="3" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
+    <div class="br"><button class="bck" onclick="rev(8)">Comparar con el texto →</button><button class="bsk" onclick="skip(8)">Ver directamente</button></div>
+    <div class="cp" id="p8">
+      <div class="cr">
+        <div class="cc cy"><div class="ct cty">TÚ ESCRIBISTE</div><div class="cx" id="y8">—</div></div>
+        <div class="cc cs"><div class="ct cts">EL TEXTO DICE</div>
+          <div class="cx">その<ruby>後<rt>ご</rt></ruby>は、40<ruby>日間<rt>にちかん</rt></ruby>の<ruby>断食<rt>だんじき</rt></ruby>をするレント（<ruby>四旬節<rt>しじゅんせつ</rt></ruby>）が<ruby>始<rt>はじ</rt></ruby>まるんだ。</div>
+        </div>
+      </div>
+      <div class="ll">↳ Eso-después, 40-días de ayuno hacer Cuaresma comienza.</div>
+      <div class="mr" id="m8"></div><button class="bn" id="n8" onclick="nxt(8)">Siguiente →</button>
+    </div>
+  </div>
+</div>
+
+<!-- §10 -->
+<div class="sc locked" id="c9">
+  <canvas class="illus" id="cv9" width="800" height="180"></canvas>
+  <div class="sc-head">
+    <div class="sc-num">§10</div>
+    <div class="sc-cue">「 La mayoría de las personas van a misa el "Miércoles de Ceniza". 」</div>
+  </div>
+  <div class="vr">
+    <div class="vc"><div class="vj">ほとんどの<ruby>人<rt>ひと</rt></ruby></div><div class="ve">la mayoría</div></div>
+    <div class="vc"><div class="vj"><ruby>灰<rt>はい</rt></ruby>の<ruby>水曜日<rt>すいようび</rt></ruby></div><div class="ve">Miércoles de Ceniza</div></div>
+    <div class="vc"><div class="vj">ミサに<ruby>行<rt>い</rt></ruby>く</div><div class="ve">ir a misa</div></div>
+  </div>
+  <div class="pa">
+    <div class="plbl">✍ Tu versión en japonés</div>
+    <div class="phint">Sujeto + fecha especial + acción — よ coloquial al cierre.</div>
+    <textarea class="pi" id="i9" placeholder="ほとんどの人が…" rows="2" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
+    <div class="br"><button class="bck" onclick="rev(9)">Comparar con el texto →</button><button class="bsk" onclick="skip(9)">Ver directamente</button></div>
+    <div class="cp" id="p9">
+      <div class="cr">
+        <div class="cc cy"><div class="ct cty">TÚ ESCRIBISTE</div><div class="cx" id="y9">—</div></div>
+        <div class="cc cs"><div class="ct cts">EL TEXTO DICE</div>
+          <div class="cx">ほとんどの<ruby>人<rt>ひと</rt></ruby>が「<ruby>灰<rt>はい</rt></ruby>の<ruby>水曜日<rt>すいようび</rt></ruby>」にミサに<ruby>行<rt>い</rt></ruby>くよ。</div>
+        </div>
+      </div>
+      <div class="ll">↳ Mayoría de personas "ceniza de miércoles" misa-a van.</div>
+      <div class="mr" id="m9"></div><button class="bn" id="n9" onclick="nxt(9)">Siguiente →</button>
+    </div>
+  </div>
+</div>
+
+<!-- §11 -->
+<div class="sc locked" id="c10">
+  <canvas class="illus" id="cv10" width="800" height="180"></canvas>
+  <div class="sc-head">
+    <div class="sc-num">§11</div>
+    <div class="sc-cue">「 Durante la Cuaresma, los viernes se salta alguna comida o no se come carne. 」</div>
+  </div>
+  <div class="vr">
+    <div class="vc"><div class="vj">レントの<ruby>間<rt>あいだ</rt></ruby></div><div class="ve">durante la Cuaresma</div></div>
+    <div class="vc"><div class="vj"><ruby>金曜日<rt>きんようび</rt></ruby>に</div><div class="ve">los viernes</div></div>
+    <div class="vc"><div class="vj"><ruby>ご飯<rt>はん</rt></ruby>を<ruby>抜<rt>ぬ</rt></ruby>く</div><div class="ve">saltarse una comida</div></div>
+    <div class="vc"><div class="vj"><ruby>肉<rt>にく</rt></ruby>を<ruby>食<rt>た</rt></ruby>べない</div><div class="ve">no comer carne</div></div>
+    <div class="vc"><div class="vj">〜たり〜たりする</div><div class="ve">hacer cosas como〜</div></div>
+  </div>
+  <div class="pa">
+    <div class="plbl">✍ Tu versión en japonés</div>
+    <div class="phint">Dos costumbres con たり〜たりするんだ.</div>
+    <textarea class="pi" id="i10" placeholder="レントの間は金曜日に…" rows="3" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
+    <div class="br"><button class="bck" onclick="rev(10)">Comparar con el texto →</button><button class="bsk" onclick="skip(10)">Ver directamente</button></div>
+    <div class="cp" id="p10">
+      <div class="cr">
+        <div class="cc cy"><div class="ct cty">TÚ ESCRIBISTE</div><div class="cx" id="y10">—</div></div>
+        <div class="cc cs"><div class="ct cts">EL TEXTO DICE</div>
+          <div class="cx">レントの<ruby>間<rt>あいだ</rt></ruby>は<ruby>金曜日<rt>きんようび</rt></ruby>に<ruby>ご飯<rt>はん</rt></ruby>を<ruby>抜<rt>ぬ</rt></ruby>いたり、<ruby>肉<rt>にく</rt></ruby>を<ruby>食<rt>た</rt></ruby>べなかったりするんだ。</div>
+        </div>
+      </div>
+      <div class="ll">↳ Cuaresma de durante-es viernes-en comida saltarse o carne no-comer hacen.</div>
+      <div class="mr" id="m10"></div><button class="bn" id="n10" onclick="nxt(10)">Siguiente →</button>
+    </div>
+  </div>
+</div>
+
+<!-- §12 -->
+<div class="sc locked" id="c11">
+  <canvas class="illus" id="cv11" width="800" height="180"></canvas>
+  <div class="sc-head">
+    <div class="sc-num">§12</div>
+    <div class="sc-cue">「 Todo continúa hasta el Viernes Santo y la misa del Domingo de Pascua, que celebra la resurrección de Jesús. 」</div>
+  </div>
+  <div class="vr">
+    <div class="vc"><div class="vj"><ruby>聖金曜日<rt>せいきんようび</rt></ruby></div><div class="ve">Viernes Santo</div></div>
+    <div class="vc"><div class="vj">イエスが<ruby>復活<rt>ふっかつ</rt></ruby>する</div><div class="ve">Jesús resucita</div></div>
+    <div class="vc"><div class="vj"><ruby>祝<rt>いわ</rt></ruby>う</div><div class="ve">celebrar</div></div>
+    <div class="vc"><div class="vj">イースターの<ruby>日曜日<rt>にちようび</rt></ruby></div><div class="ve">Domingo de Pascua</div></div>
+    <div class="vc"><div class="vj">〜まで<ruby>続<rt>つづ</rt></ruby>く</div><div class="ve">continúa hasta〜</div></div>
+  </div>
+  <div class="pa">
+    <div class="plbl">✍ Tu versión en japonés</div>
+    <div class="phint">El arco completo — 聖金曜日 + Domingo de Pascua + まで続くんだよ.</div>
+    <textarea class="pi" id="i11" placeholder="聖金曜日、そしてイエスが…" rows="3" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
+    <div class="br"><button class="bck" onclick="rev(11)">Comparar con el texto →</button><button class="bsk" onclick="skip(11)">Ver directamente</button></div>
+    <div class="cp" id="p11">
+      <div class="cr">
+        <div class="cc cy"><div class="ct cty">TÚ ESCRIBISTE</div><div class="cx" id="y11">—</div></div>
+        <div class="cc cs"><div class="ct cts">EL TEXTO DICE</div>
+          <div class="cx"><ruby>聖<rt>せい</rt></ruby><ruby>金曜日<rt>きんようび</rt></ruby>、そしてイエスが<ruby>復活<rt>ふっかつ</rt></ruby>したのを<ruby>祝<rt>いわ</rt></ruby>うイースターの<ruby>日曜日<rt>にちようび</rt></ruby>のミサまで<ruby>続<rt>つづ</rt></ruby>くんだよ。</div>
+        </div>
+      </div>
+      <div class="ll">↳ Viernes-Santo, y Jesús resucitó celebrar Pascua de domingo de misa hasta continúa.</div>
+      <div class="mr" id="m11"></div><button class="bn" id="n11" onclick="fin()">Ver resultado →</button>
+    </div>
+  </div>
+</div>
+
+<!-- FINAL -->
+<div class="fc" id="fin">
+  <div class="fb">Eco Narrativo · イースター メキシコ · 完了</div>
+  <div class="fk">よくできました</div>
+  <div class="ft">Las 12 escenas — 完了</div>
+  <div class="fd">Produjiste japonés coloquial auténtico desde un testimonio personal. Semana Santa en México — retiro, Vía Crucis, Cuaresma, Miércoles de Ceniza, Domingo de Pascua.</div>
+  <div class="fs">
+    <div class="fi"><div class="fn" id="sw">—</div><div class="fl">escritas</div></div>
+    <div class="fi"><div class="fn">12</div><div class="fl">total</div></div>
+    <div class="fi"><div class="fn" id="sc2">—</div><div class="fl">caracteres</div></div>
+  </div>
+  <button class="brs" onclick="reset()">↺ Volver a empezar</button>
+</div>
+
+</main>
+
+<!-- NAV 12 dots -->
+<div class="nav">
+  <div class="nd now" id="d0" onclick="goTo(0)"></div>
+  <div class="nd" id="d1" onclick="goTo(1)"></div>
+  <div class="nd" id="d2" onclick="goTo(2)"></div>
+  <div class="nd" id="d3" onclick="goTo(3)"></div>
+  <div class="nd" id="d4" onclick="goTo(4)"></div>
+  <div class="nd" id="d5" onclick="goTo(5)"></div>
+  <div class="nd" id="d6" onclick="goTo(6)"></div>
+  <div class="nd" id="d7" onclick="goTo(7)"></div>
+  <div class="nd" id="d8" onclick="goTo(8)"></div>
+  <div class="nd" id="d9" onclick="goTo(9)"></div>
+  <div class="nd" id="d10" onclick="goTo(10)"></div>
+  <div class="nd" id="d11" onclick="goTo(11)"></div>
+  <div class="nlb" id="nlb">§1/12</div>
+</div>
+
+<script>
+var N=12;
+var S={done:new Array(N).fill(false),wr:0,ch:0};
+
+/* ── ILLUSTRATIONS ── */
+var ILL=[
+  /* §1 — México, jóvenes, retiro espiritual */
+  function(c,w,h){
+    var g=c.createLinearGradient(0,0,w,h);g.addColorStop(0,'#fff8e8');g.addColorStop(1,'#ffebc8');
+    c.fillStyle=g;c.fillRect(0,0,w,h);
+    // Mexican landscape silhouette
+    c.fillStyle='#e8a030';
+    c.beginPath();c.moveTo(0,h*.7);c.lineTo(w*.15,h*.3);c.lineTo(w*.3,h*.55);
+    c.lineTo(w*.45,h*.2);c.lineTo(w*.6,h*.45);c.lineTo(w*.75,h*.25);c.lineTo(w*.9,h*.5);c.lineTo(w,h*.6);c.lineTo(w,h);c.lineTo(0,h);c.closePath();c.fill();
+    // Sun
+    c.fillStyle='#f5c030';c.beginPath();c.arc(w*.82,h*.22,h*.14,0,Math.PI*2);c.fill();
+    // Cross silhouette
+    c.fillStyle='#5a3010';c.fillRect(w*.46,h*.08,w*.04,h*.42);
+    c.fillRect(w*.38,h*.2,w*.2,h*.06);
+    // Young people figures
+    var pp=[[.12,.68],[.22,.65],[.32,.7],[.55,.65],[.65,.68]];
+    pp.forEach(function(p,i){
+      var hue=['#e07050','#5080c0','#50a060','#c050a0','#e0a030'][i%5];
+      c.fillStyle='#ffc9a0';c.beginPath();c.arc(w*p[0],h*(p[1]-.1),h*.08,0,Math.PI*2);c.fill();
+      c.fillStyle=hue;c.beginPath();c.arc(w*p[0],h*(p[1]+.02),h*.12,0,Math.PI,true);c.fill();
+    });
+    c.fillStyle='rgba(90,48,16,.65)';c.font='bold '+Math.round(h*.13)+'px sans-serif';
+    c.textAlign='left';c.fillText('メキシコのイースター',w*.03,h*.96);
+  },
+  /* §2 — patio del colegio, Vía Crucis */
+  function(c,w,h){
+    var g=c.createLinearGradient(0,0,0,h);g.addColorStop(0,'#e8f0f8');g.addColorStop(1,'#d0e4f4');
+    c.fillStyle=g;c.fillRect(0,0,w,h);
+    // school building
+    c.fillStyle='#c8b090';c.fillRect(0,h*.1,w*.4,h*.8);
+    c.fillStyle='#a89070';c.fillRect(0,h*.1,w*.4,h*.08);
+    for(var xi=0;xi<3;xi++){c.fillStyle='#aaddff';c.fillRect(w*(.04+xi*.13),h*.25,w*.09,h*.18);}
+    for(var xi2=0;xi2<3;xi2++){c.fillStyle='#aaddff';c.fillRect(w*(.04+xi2*.13),h*.55,w*.09,h*.18);}
+    // courtyard/patio
+    c.fillStyle='#d8c8a0';c.fillRect(w*.42,h*.3,w*.55,h*.6);
+    c.strokeStyle='#c8b890';c.lineWidth=1.5;
+    for(var li=0;li<4;li++){c.beginPath();c.moveTo(w*.42,h*(.35+li*.13));c.lineTo(w*.97,h*(.35+li*.13));c.stroke();}
+    // cross in center
+    c.fillStyle='#8a5030';c.fillRect(w*.67,h*.32,w*.03,h*.35);
+    c.fillRect(w*.6,h*.42,w*.17,h*.05);
+    // group walking
+    [.48,.55,.62,.72,.8].forEach(function(x,i){
+      c.fillStyle='#ffc9a0';c.beginPath();c.arc(w*x,h*.75,h*.06,0,Math.PI*2);c.fill();
+      c.fillStyle=['#e07050','#5080d0','#60a050','#c050a0','#e0c030'][i];
+      c.fillRect(w*(x-.02),h*.81,w*.04,h*.12);
+    });
+    c.fillStyle='rgba(80,50,20,.65)';c.font='bold '+Math.round(h*.13)+'px sans-serif';
+    c.textAlign='left';c.fillText('2泊3日・学校の中庭',w*.03,h*.96);
+  },
+  /* §3 — descalzarse */
+  function(c,w,h){
+    c.fillStyle='#fdf4e0';c.fillRect(0,0,w,h);
+    // floor
+    c.fillStyle='#e8d090';c.fillRect(0,h*.7,w,h*.3);
+    c.strokeStyle='#d8c080';c.lineWidth=1.5;
+    for(var xi=0;xi<8;xi++){c.beginPath();c.moveTo(w*xi*.14,h*.7);c.lineTo(w*xi*.14,h);c.stroke();}
+    // shoes kicked off
+    c.fillStyle='#5a3010';
+    [[.15,.72],[.22,.68]].forEach(function(p){
+      c.beginPath();c.ellipse(w*p[0],h*p[1],w*.06,h*.06,-.4,0,Math.PI*2);c.fill();
+    });
+    // socks
+    c.fillStyle='#fff';
+    [[.35,.74],[.42,.70]].forEach(function(p){
+      c.beginPath();c.ellipse(w*p[0],h*p[1],w*.04,h*.05,.3,0,Math.PI*2);c.fill();
+      c.strokeStyle='#ddd';c.lineWidth=1;c.stroke();
+    });
+    // shirt off
+    c.fillStyle='#5080d0';c.beginPath();
+    c.moveTo(w*.6,h*.65);c.lineTo(w*.75,h*.55);c.lineTo(w*.78,h*.7);c.lineTo(w*.7,h*.8);c.lineTo(w*.58,h*.78);c.closePath();c.fill();
+    // pants rolled up (person)
+    c.fillStyle='#ffc9a0';c.beginPath();c.arc(w*.5,h*.3,h*.12,0,Math.PI*2);c.fill();
+    c.fillStyle='#888';c.beginPath();c.arc(w*.5,h*.3,h*.12,Math.PI,Math.PI*2);c.fill();
+    c.strokeStyle='#888';c.lineWidth=5;
+    c.beginPath();c.moveTo(w*.5,h*.42);c.lineTo(w*.44,h*.68);c.stroke();
+    c.beginPath();c.moveTo(w*.5,h*.42);c.lineTo(w*.56,h*.68);c.stroke();
+    // rolled up indication
+    c.strokeStyle='#e07b20';c.lineWidth=3;
+    c.beginPath();c.moveTo(w*.41,h*.62);c.lineTo(w*.47,h*.65);c.stroke();
+    c.beginPath();c.moveTo(w*.53,h*.62);c.lineTo(w*.59,h*.65);c.stroke();
+    c.fillStyle='rgba(130,80,20,.65)';c.font='bold '+Math.round(h*.13)+'px sans-serif';
+    c.textAlign='left';c.fillText('シャツも靴も靴下も脱いで',w*.03,h*.96);
+  },
+  /* §4 — suelo caliente, caminando descalzo */
+  function(c,w,h){
+    var g=c.createLinearGradient(0,0,0,h);g.addColorStop(0,'#fff0c0');g.addColorStop(1,'#ffd080');
+    c.fillStyle=g;c.fillRect(0,0,w,h);
+    // hot sun
+    c.fillStyle='rgba(255,200,0,.5)';
+    for(var ri=0;ri<4;ri++){c.beginPath();c.arc(w*.88,h*.15,h*(ri*.08+.08),0,Math.PI*2);c.fill();}
+    c.fillStyle='#ffd000';c.beginPath();c.arc(w*.88,h*.15,h*.1,0,Math.PI*2);c.fill();
+    // hot ground heat waves
+    c.strokeStyle='rgba(255,120,0,.35)';c.lineWidth=2;
+    for(var wi=0;wi<6;wi++){
+      c.beginPath();
+      c.moveTo(w*(wi*.18+.05),h*.75);
+      c.bezierCurveTo(w*(wi*.18+.08),h*.6,w*(wi*.18+.12),h*.65,w*(wi*.18+.15),h*.55);
+      c.stroke();
+    }
+    // ground
+    c.fillStyle='#e8a030';c.fillRect(0,h*.78,w,h*.22);
+    // footprints
+    c.fillStyle='rgba(180,80,20,.4)';
+    [[.12,.82],[.25,.85],[.38,.81],[.52,.84],[.65,.82],[.78,.85]].forEach(function(p){
+      c.beginPath();c.ellipse(w*p[0],h*p[1],w*.025,h*.04,.2,0,Math.PI*2);c.fill();
+    });
+    // walking figure
+    c.fillStyle='#ffc9a0';c.beginPath();c.arc(w*.5,h*.35,h*.12,0,Math.PI*2);c.fill();
+    c.strokeStyle='#888';c.lineWidth=5;
+    c.beginPath();c.moveTo(w*.5,h*.47);c.lineTo(w*.5,h*.7);c.stroke();
+    c.beginPath();c.moveTo(w*.5,h*.55);c.lineTo(w*.38,h*.5);c.stroke();
+    c.beginPath();c.moveTo(w*.5,h*.55);c.lineTo(w*.62,h*.52);c.stroke();
+    c.beginPath();c.moveTo(w*.5,h*.7);c.lineTo(w*.42,h*.82);c.stroke();
+    c.beginPath();c.moveTo(w*.5,h*.7);c.lineTo(w*.6,h*.78);c.stroke();
+    c.fillStyle='rgba(150,60,0,.7)';c.font='bold '+Math.round(h*.13)+'px sans-serif';
+    c.textAlign='left';c.fillText('地面が焼けるほど熱くても',w*.03,h*.96);
+  },
+  /* §5 — Cruz, Jesús sufrimiento */
+  function(c,w,h){
+    var g=c.createLinearGradient(0,0,0,h);g.addColorStop(0,'#f0e8d8');g.addColorStop(1,'#e0d0b8');
+    c.fillStyle=g;c.fillRect(0,0,w,h);
+    // large cross
+    c.fillStyle='rgba(100,60,20,.8)';c.fillRect(w*.46,h*.05,w*.06,h*.7);
+    c.fillRect(w*.28,h*.22,w*.42,h*.1);
+    // glow
+    c.fillStyle='rgba(255,200,100,.15)';c.beginPath();c.arc(w*.49,h*.35,h*.4,0,Math.PI*2);c.fill();
+    // kneeling figures
+    [[.15,.75],[.25,.78],[.72,.73],[.82,.76]].forEach(function(p,i){
+      c.fillStyle='#ffc9a0';c.beginPath();c.arc(w*p[0],h*(p[1]-.12),h*.07,0,Math.PI*2);c.fill();
+      c.fillStyle=['#e07050','#5080d0','#60a050','#c050a0'][i];
+      // kneeling posture
+      c.beginPath();c.arc(w*p[0],h*(p[1]-.02),h*.1,0,Math.PI,true);c.fill();
+    });
+    c.fillStyle='rgba(80,40,10,.7)';c.font='bold '+Math.round(h*.13)+'px sans-serif';
+    c.textAlign='left';c.fillText('苦しみを体験するため',w*.03,h*.96);
+  },
+  /* §6 — 13 veces cayendo */
+  function(c,w,h){
+    c.fillStyle='#f0ece0';c.fillRect(0,0,w,h);
+    // ground
+    c.fillStyle='#d8c8a0';c.fillRect(0,h*.72,w,h*.28);
+    // sequence of 13 falling figures (simplified)
+    var positions=[.06,.13,.20,.27,.34,.41,.48,.55,.62,.69,.76,.83,.90];
+    positions.forEach(function(x,i){
+      var alpha=0.3+i*.055;
+      // falling figure
+      c.save();c.globalAlpha=alpha;
+      c.fillStyle='#ffc9a0';c.beginPath();c.arc(w*x,h*.5,h*.07,0,Math.PI*2);c.fill();
+      c.strokeStyle='#888';c.lineWidth=3;
+      // tilted body
+      c.save();c.translate(w*x,h*.6);c.rotate(Math.PI/4*(1-i/12));
+      c.beginPath();c.moveTo(0,0);c.lineTo(0,h*.18);c.stroke();
+      c.restore();
+      // number
+      if(i===12){
+        c.fillStyle='#e07b20';c.font='bold '+Math.round(h*.11)+'px sans-serif';
+        c.textAlign='center';c.fillText('13',w*x,h*.35);
+      }
+      c.restore();
+    });
+    c.fillStyle='rgba(100,60,20,.7)';c.font='bold '+Math.round(h*.13)+'px sans-serif';
+    c.textAlign='left';c.fillText('13回崩れ落ちた場面',w*.03,h*.96);
+  },
+  /* §7 — boca abajo, rosario */
+  function(c,w,h){
+    var g=c.createLinearGradient(0,0,0,h);g.addColorStop(0,'#ffe8d0');g.addColorStop(1,'#ffd0a0');
+    c.fillStyle=g;c.fillRect(0,0,w,h);
+    // hot ground
+    c.fillStyle='#e89030';c.fillRect(0,h*.65,w,h*.35);
+    // prostrated figures boca abajo
+    [[.15,.7],[.38,.68],[.61,.71],[.82,.69]].forEach(function(p,i){
+      c.fillStyle='#ffc9a0';
+      c.beginPath();c.ellipse(w*p[0],h*p[1],w*.1,h*.06,0,0,Math.PI*2);c.fill();
+      // shirt color
+      c.fillStyle=['#e07050','#5080d0','#60a050','#c050a0'][i];
+      c.beginPath();c.ellipse(w*p[0],h*(p[1]+.03),w*.08,h*.04,0,0,Math.PI);c.fill();
+    });
+    // rosary beads (decorative)
+    c.strokeStyle='rgba(180,120,40,.6)';c.lineWidth=2;
+    c.beginPath();
+    for(var bi=0;bi<12;bi++){
+      var angle=bi/12*Math.PI*2;
+      var bx=w*.85+Math.cos(angle)*w*.07;
+      var by=h*.35+Math.sin(angle)*h*.12;
+      c.beginPath();c.arc(bx,by,h*.025,0,Math.PI*2);c.fillStyle='rgba(160,100,30,.7)';c.fill();
+    }
+    // cross on rosary
+    c.fillStyle='rgba(120,70,20,.8)';c.fillRect(w*.82,h*.48,w*.01,h*.07);
+    c.fillRect(w*.79,h*.52,w*.07,h*.02);
+    c.fillStyle='rgba(150,70,20,.7)';c.font='bold '+Math.round(h*.13)+'px sans-serif';
+    c.textAlign='left';c.fillText('ロザリオの祈りを捧げる',w*.03,h*.96);
+  },
+  /* §8 — rebeldía en secundaria, resultó útil */
+  function(c,w,h){
+    var g=c.createLinearGradient(0,0,w,h);g.addColorStop(0,'#e8f0f8');g.addColorStop(1,'#d0e4f8');
+    c.fillStyle=g;c.fillRect(0,0,w,h);
+    // school desk
+    c.fillStyle='#c8a870';c.beginPath();c.roundRect(w*.3,h*.4,w*.5,h*.1,4);c.fill();
+    c.fillStyle='#b89860';c.fillRect(w*.35,h*.5,w*.04,h*.3);
+    c.fillRect(w*.71,h*.5,w*.04,h*.3);
+    // teen with attitude (arms crossed)
+    c.fillStyle='#ffc9a0';c.beginPath();c.arc(w*.55,h*.2,h*.12,0,Math.PI*2);c.fill();
+    c.fillStyle='#334455';c.beginPath();c.arc(w*.55,h*.2,h*.12,Math.PI,Math.PI*2);c.fill();
+    c.strokeStyle='#334455';c.lineWidth=6;
+    c.beginPath();c.moveTo(w*.55,h*.32);c.lineTo(w*.55,h*.55);c.stroke();
+    // arms crossed
+    c.beginPath();c.moveTo(w*.55,h*.4);c.lineTo(w*.38,h*.46);c.stroke();
+    c.beginPath();c.moveTo(w*.55,h*.4);c.lineTo(w*.72,h*.46);c.stroke();
+    c.beginPath();c.moveTo(w*.38,h*.46);c.bezierCurveTo(w*.4,h*.5,w*.5,h*.5,w*.52,h*.46);c.stroke();
+    c.beginPath();c.moveTo(w*.72,h*.46);c.bezierCurveTo(w*.7,h*.5,w*.6,h*.5,w*.58,h*.46);c.stroke();
+    // before/after arrow
+    c.strokeStyle='var(--teal)';c.strokeStyle='#4ecdc4';c.lineWidth=3;
+    c.beginPath();c.moveTo(w*.2,h*.5);c.lineTo(w*.28,h*.5);c.stroke();
+    c.beginPath();c.moveTo(w*.25,h*.44);c.lineTo(w*.28,h*.5);c.lineTo(w*.25,h*.56);c.stroke();
+    // heart (change)
+    c.fillStyle='rgba(255,80,120,.7)';c.beginPath();
+    c.moveTo(w*.12,h*.42);c.bezierCurveTo(w*.12,h*.38,w*.07,h*.38,w*.07,h*.43);
+    c.bezierCurveTo(w*.07,h*.5,w*.12,h*.55,w*.12,h*.58);
+    c.bezierCurveTo(w*.12,h*.55,w*.17,h*.5,w*.17,h*.43);
+    c.bezierCurveTo(w*.17,h*.38,w*.12,h*.38,w*.12,h*.42);c.fill();
+    c.fillStyle='rgba(20,80,140,.7)';c.font='bold '+Math.round(h*.13)+'px sans-serif';
+    c.textAlign='left';c.fillText('ガチでためになった',w*.03,h*.96);
+  },
+  /* §9 — Cuaresma 40 días */
+  function(c,w,h){
+    var g=c.createLinearGradient(0,0,0,h);g.addColorStop(0,'#f0e8d8');g.addColorStop(1,'#e8d8c0');
+    c.fillStyle=g;c.fillRect(0,0,w,h);
+    // calendar strip
+    c.fillStyle='#fff';c.beginPath();c.roundRect(w*.05,h*.12,w*.9,h*.6,10);c.fill();
+    c.strokeStyle='#ddd';c.lineWidth=1.5;c.stroke();
+    // 40 days grid
+    var cols=8,rows=5;
+    for(var r=0;r<rows;r++){
+      for(var col=0;col<cols;col++){
+        var idx=r*cols+col;
+        if(idx>=40)break;
+        var cx2=w*(.12+col*.11),cy2=h*(.22+r*.11);
+        c.fillStyle=idx<3?'#ffc040':'rgba(150,100,50,.15)';
+        c.beginPath();c.arc(cx2,cy2,h*.04,0,Math.PI*2);c.fill();
+        if(idx===39){c.fillStyle='#e07b20';c.beginPath();c.arc(cx2,cy2,h*.05,0,Math.PI*2);c.fill();}
+      }
+    }
+    c.fillStyle='rgba(80,50,20,.7)';c.font='bold '+Math.round(h*.15)+'px sans-serif';
+    c.textAlign='center';c.fillText('40',w*.82,h*.55);
+    c.font=Math.round(h*.1)+'px sans-serif';c.fillText('日間',w*.82,h*.68);
+    c.fillStyle='rgba(100,60,20,.65)';c.font='bold '+Math.round(h*.13)+'px sans-serif';
+    c.textAlign='left';c.fillText('レント（四旬節）始まる',w*.03,h*.96);
+  },
+  /* §10 — Miércoles de Ceniza */
+  function(c,w,h){
+    var g=c.createLinearGradient(0,0,0,h);g.addColorStop(0,'#ece8e0');g.addColorStop(1,'#d8d0c4');
+    c.fillStyle=g;c.fillRect(0,0,w,h);
+    // ash cross on forehead
+    c.fillStyle='#ffc9a0';c.beginPath();c.arc(w*.5,h*.38,h*.2,0,Math.PI*2);c.fill();
+    // hair
+    c.fillStyle='#5a3a1a';c.beginPath();c.arc(w*.5,h*.38,h*.2,Math.PI,Math.PI*2);c.fill();
+    // ash cross
+    c.fillStyle='rgba(60,50,40,.8)';c.fillRect(w*.47,h*.22,w*.055,h*.12);
+    c.fillRect(w*.42,h*.27,w*.155,h*.04);
+    // church silhouette background
+    c.fillStyle='rgba(100,90,80,.2)';
+    c.beginPath();c.moveTo(w*.75,h*.7);c.lineTo(w*.75,h*.3);c.lineTo(w*.82,h*.3);c.lineTo(w*.82,h*.18);
+    c.lineTo(w*.85,h*.14);c.lineTo(w*.88,h*.18);c.lineTo(w*.88,h*.3);c.lineTo(w*.95,h*.3);c.lineTo(w*.95,h*.7);c.closePath();c.fill();
+    // people queue
+    [.12,.2,.28].forEach(function(x){
+      c.fillStyle='#ffc9a0';c.beginPath();c.arc(w*x,h*.6,h*.07,0,Math.PI*2);c.fill();
+      c.fillStyle='#888';c.fillRect(w*(x-.015),h*.67,w*.03,h*.12);
+    });
+    c.fillStyle='rgba(60,50,40,.7)';c.font='bold '+Math.round(h*.13)+'px sans-serif';
+    c.textAlign='left';c.fillText('灰の水曜日・ミサへ',w*.03,h*.96);
+  },
+  /* §11 — ayuno viernes, no carne */
+  function(c,w,h){
+    var g=c.createLinearGradient(0,0,0,h);g.addColorStop(0,'#f0f4f0');g.addColorStop(1,'#dce8dc');
+    c.fillStyle=g;c.fillRect(0,0,w,h);
+    // plate with X (no meat)
+    c.fillStyle='#fff';c.beginPath();c.arc(w*.3,h*.45,h*.28,0,Math.PI*2);c.fill();
+    c.strokeStyle='#ddd';c.lineWidth=3;c.stroke();
+    // meat piece crossed out
+    c.fillStyle='#e07050';c.beginPath();c.ellipse(w*.3,h*.45,w*.1,h*.12,.3,0,Math.PI*2);c.fill();
+    // cross out
+    c.strokeStyle='#e03030';c.lineWidth=5;
+    c.beginPath();c.moveTo(w*.18,h*.32);c.lineTo(w*.42,h*.58);c.stroke();
+    c.beginPath();c.moveTo(w*.42,h*.32);c.lineTo(w*.18,h*.58);c.stroke();
+    // fish (sí se puede)
+    c.fillStyle='#60a0c0';c.beginPath();
+    c.ellipse(w*.7,h*.4,w*.12,h*.08,0,0,Math.PI*2);c.fill();
+    c.fillStyle='#50909a';
+    c.beginPath();c.moveTo(w*.84,h*.4);c.lineTo(w*.88,h*.33);c.lineTo(w*.88,h*.47);c.closePath();c.fill();
+    c.fillStyle='#fff';c.beginPath();c.arc(w*.66,h*.37,h*.025,0,Math.PI*2);c.fill();
+    // calendar friday
+    c.fillStyle='rgba(60,120,60,.15)';c.beginPath();c.roundRect(w*.58,h*.6,w*.35,h*.28,8);c.fill();
+    c.strokeStyle='rgba(60,120,60,.3)';c.lineWidth=1.5;c.stroke();
+    c.fillStyle='rgba(40,100,40,.8)';c.font='bold '+Math.round(h*.14)+'px sans-serif';
+    c.textAlign='center';c.fillText('金',w*.755,h*.78);
+    c.fillStyle='rgba(40,100,40,.7)';c.font='bold '+Math.round(h*.13)+'px sans-serif';
+    c.textAlign='left';c.fillText('金曜日・肉を食べない',w*.03,h*.96);
+  },
+  /* §12 — Domingo de Pascua, resurrección */
+  function(c,w,h){
+    var g=c.createLinearGradient(0,0,0,h);g.addColorStop(0,'#fff8e8');g.addColorStop(1,'#ffecc0');
+    c.fillStyle=g;c.fillRect(0,0,w,h);
+    // sunrise glow
+    c.fillStyle='rgba(255,200,80,.3)';c.beginPath();c.arc(w*.5,h,w*.8,Math.PI,Math.PI*2);c.fill();
+    c.fillStyle='rgba(255,220,100,.4)';c.beginPath();c.arc(w*.5,h,w*.5,Math.PI,Math.PI*2);c.fill();
+    c.fillStyle='#ffd040';c.beginPath();c.arc(w*.5,h*.05,h*.18,0,Math.PI*2);c.fill();
+    // rays
+    c.strokeStyle='rgba(255,200,50,.4)';c.lineWidth=8;
+    for(var a=0;a<12;a++){
+      var angle=a/12*Math.PI*2;
+      c.beginPath();c.moveTo(w*.5+Math.cos(angle)*h*.22,h*.05+Math.sin(angle)*h*.22);
+      c.lineTo(w*.5+Math.cos(angle)*h*.42,h*.05+Math.sin(angle)*h*.42);c.stroke();
+    }
+    // cross (empty tomb symbol)
+    c.fillStyle='rgba(100,60,20,.7)';c.fillRect(w*.46,h*.2,w*.05,h*.5);
+    c.fillRect(w*.35,h*.3,w*.27,h*.08);
+    // celebration figures
+    [[.15,.78],[.28,.75],[.72,.77],[.85,.74]].forEach(function(p,i){
+      c.fillStyle='#ffc9a0';c.beginPath();c.arc(w*p[0],h*(p[1]-.12),h*.07,0,Math.PI*2);c.fill();
+      c.fillStyle=['#e07050','#5080d0','#60a050','#c050a0'][i];
+      // raised arms
+      c.strokeStyle=['#e07050','#5080d0','#60a050','#c050a0'][i];c.lineWidth=4;
+      c.beginPath();c.moveTo(w*p[0],h*(p[1]-.05));c.lineTo(w*p[0],h*(p[1]+.12));c.stroke();
+      c.beginPath();c.moveTo(w*p[0],h*(p[1]+.02));c.lineTo(w*(p[0]-.06),h*(p[1]-.08));c.stroke();
+      c.beginPath();c.moveTo(w*p[0],h*(p[1]+.02));c.lineTo(w*(p[0]+.06),h*(p[1]-.08));c.stroke();
+    });
+    c.fillStyle='rgba(130,80,10,.7)';c.font='bold '+Math.round(h*.13)+'px sans-serif';
+    c.textAlign='left';c.fillText('イースターの日曜日・復活',w*.03,h*.96);
+  },
+];
+
+function drawAll(){
+  ILL.forEach(function(fn,i){
+    var cv=document.getElementById('cv'+i);if(!cv)return;
+    cv.width=cv.offsetWidth||800;cv.height=Math.round(cv.width*.235)||180;
+    var ctx=cv.getContext('2d');
+    try{fn(ctx,cv.width,cv.height);}catch(e){}
+  });
+}
+
+/* ── TEXT REFERENCE ── */
+var HIST=[
+  {jp:'メキシコでは4月ごろのイースターの時期に、12歳から18歳の若者たちが神様を見つけるための修行（リトリート）に行くんだ。',es:'En México, durante la época de Pascua alrededor de abril, los jóvenes de entre 12 y 18 años van a un retiro espiritual para encontrar a Dios.'},
+  {jp:'2泊3日で過ごす学校の中庭で「十字架の道行」を再現するんだよね。',es:'Durante esas dos noches y tres días, recrean el "Vía Crucis" en el patio del colegio.'},
+  {jp:'その時はシャツも靴も靴下も脱いで、ズボンの裾をちょっと捲り上げるんだ。',es:'En ese momento se quitan la camisa, los zapatos y los calcetines, y se arremancan un poco el pantalón.'},
+  {jp:'地面が焼けるほど熱くても、そのままの姿で校庭を歩き回るんだよ。',es:'Aunque el suelo esté hirviendo, caminan por el patio tal como están.'},
+  {jp:'これは、イエスが磔にされるまでに味わった苦しみを、自分たちも体験するためなんだ。',es:'Esto es para que ellos también experimenten el sufrimiento que Jesús vivió antes de ser crucificado.'},
+  {jp:'イエスが13回崩れ落ちた場面も再現するんだ。',es:'También recrean la escena en la que Jesús cae 13 veces.'},
+  {jp:'熱い地面にうつ伏せになって、倒れる度に立ち止まって、数分間ロザリオの祈りを捧げるんだよね。',es:'Se acuestan boca abajo en el suelo caliente, se detienen cada vez que caen y rezan el rosario durante varios minutos.'},
+  {jp:'罰みたいに聞こえるけど、中学の頃の反抗期だった私には、ガチでためになったんだ。',es:'Puede sonar como un castigo, pero a mí, que estaba en plena etapa de rebeldía en la secundaria, me sirvió de verdad.'},
+  {jp:'その後は、40日間の断食をするレント（四旬節）が始まるんだ。',es:'Después de eso comienza la Cuaresma, el período de ayuno de 40 días.'},
+  {jp:'ほとんどの人が「灰の水曜日」にミサに行くよ。',es:'La mayoría de las personas van a misa el "Miércoles de Ceniza".'},
+  {jp:'レントの間は金曜日にご飯を抜いたり、肉を食べなかったりするんだ。',es:'Durante la Cuaresma, los viernes se salta alguna comida o no se come carne.'},
+  {jp:'聖金曜日、そしてイエスが復活したのを祝うイースターの日曜日のミサまで続くんだよ。',es:'Todo continúa hasta el Viernes Santo y la misa del Domingo de Pascua, que celebra la resurrección de Jesús.'},
+];
+
+function upd(){
+  var n=S.done.filter(Boolean).length,pct=Math.round(n/N*100);
+  document.getElementById('pf').style.width=pct+'%';
+  document.getElementById('ptx').innerText='Escena '+n+' de '+N;
+  document.getElementById('ppc').innerText=pct+'%';
+  for(var i=0;i<N;i++){var d=document.getElementById('d'+i);if(d){d.className='nd';if(S.done[i])d.classList.add('ok');}}
+}
+
+function rev(i){
+  var inp=document.getElementById('i'+i),txt=inp.value.trim();
+  if(!txt){inp.style.borderColor='var(--red)';inp.placeholder='Escribe algo ✍';
+    setTimeout(function(){inp.style.borderColor='';},2000);return;}
+  document.getElementById('y'+i).innerText=txt;
+  S.wr++;S.ch+=txt.length;mostrar(i);espejo(i,txt);
+}
+function skip(i){
+  document.getElementById('y'+i).innerHTML='<span style="color:#ccc;font-style:italic;font-size:.82rem;">— (saltado)</span>';
+  mostrar(i);
+}
+function mostrar(i){
+  var p=document.getElementById('p'+i),n=document.getElementById('n'+i);
+  p.classList.add('on');n.classList.add('on');
+  document.getElementById('c'+i).querySelectorAll('.bck,.bsk').forEach(function(b){b.disabled=true;b.style.opacity='.32';});
+  S.done[i]=true;document.getElementById('c'+i).classList.add('done');upd();
+  setTimeout(function(){p.scrollIntoView({behavior:'smooth',block:'nearest'});},160);
+}
+function nxt(i){
+  if(i<N-1){
+    var nc=document.getElementById('c'+(i+1));
+    nc.classList.remove('locked');nc.classList.add('unlocking');
+    setTimeout(function(){nc.classList.remove('unlocking');nc.classList.add('active');},460);
+    for(var j=0;j<N;j++){var d=document.getElementById('d'+j);if(d){d.className='nd';if(S.done[j])d.classList.add('ok');}}
+    var nd=document.getElementById('d'+(i+1));if(nd)nd.classList.add('now');
+    document.getElementById('nlb').innerText='§'+(i+2)+'/12';
+    setTimeout(function(){
+      nc.scrollIntoView({behavior:'smooth',block:'start'});
+      var cv=document.getElementById('cv'+(i+1));if(!cv)return;
+      cv.width=cv.offsetWidth||800;cv.height=Math.round(cv.width*.235)||180;
+      var ctx=cv.getContext('2d');try{ILL[i+1](ctx,cv.width,cv.height);}catch(e){}
+    },500);
+  }
+}
+function fin(){
+  var f=document.getElementById('fin');f.classList.add('on');
+  document.getElementById('sw').innerText=S.wr;
+  document.getElementById('sc2').innerText=S.ch;
+  setTimeout(function(){f.scrollIntoView({behavior:'smooth',block:'center'});},200);
+}
+
+/* ── MIRROR ── */
+function espejo(i,txt){
+  var m=document.getElementById('m'+i);if(!m)return;
+  var h=HIST[i];
+  var prompt=[
+    'Eres el espejo del Método Maru 3C para producción en japonés coloquial (テキスト personal/cultura).',
+    'Este texto es un testimonio personal coloquial con んだ, んだよね, んだよ, よ, けど.',
+    'Texto original: '+h.jp,
+    'Traducción: '+h.es,
+    'El alumno escribió: '+txt,
+    'Responde SOLO en JSON puro:',
+    '{"traduccion":"traducción fiel al español","puente":"versión del alumno con mínimo ajuste hacia el texto — si ya es similar devuelve la misma","pregunta":"pregunta corta en japonés sobre el contenido cultural, máx 12 palabras","valida":true_o_false}'
+  ].join('\n');
+  fetch('https://api.anthropic.com/v1/messages',{
+    method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({model:'claude-sonnet-4-20250514',max_tokens:500,
+      messages:[{role:'user',content:prompt}]})
+  }).then(function(r){return r.json();})
+  .then(function(d){
+    var raw=(d.content&&d.content[0]&&d.content[0].text)||'';
+    raw=raw.replace(/```json|```/g,'').trim();
+    var p;try{p=JSON.parse(raw);}catch(e){p=null;}
+    if(!p)return;
+    var o='<div class="mh">✦ Espejo</div><div class="mb">';
+    o+='<div class="ml">Lo que dijiste</div><div class="mv it">'+esc(p.traduccion)+'</div>';
+    if(p.puente&&p.puente.trim()!==txt.trim()){
+      o+='<div class="md"></div>';
+      o+='<div class="ml">Un paso hacia el texto</div>';
+      o+='<div class="mv jp">'+esc(p.puente)+'</div>';
+    }
+    if(p.valida){o+='<div class="md"></div><div class="mok">✓ Tu japonés comunica bien.</div>';}
+    o+='<div class="md"></div><div class="mq">'+esc(p.pregunta)+'</div></div>';
+    m.innerHTML=o;m.classList.add('on');
+  }).catch(function(){});
+}
+
+function esc(s){if(!s)return'';return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function goTo(i){
+  if(!S.done[i]&&i>0&&!S.done[i-1])return;
+  document.getElementById('c'+i).scrollIntoView({behavior:'smooth',block:'start'});
+}
+function reset(){
+  S={done:new Array(N).fill(false),wr:0,ch:0};
+  for(var i=0;i<N;i++){
+    var inp=document.getElementById('i'+i);if(inp)inp.value='';
+    var p=document.getElementById('p'+i);if(p)p.classList.remove('on');
+    var n=document.getElementById('n'+i);if(n)n.classList.remove('on');
+    var mm=document.getElementById('m'+i);if(mm){mm.innerHTML='';mm.classList.remove('on');}
+    var c=document.getElementById('c'+i);
+    if(c){c.classList.remove('done','active','unlocking');
+      c.querySelectorAll('.bck,.bsk').forEach(function(b){b.disabled=false;b.style.opacity='';});}
+  }
+  document.getElementById('c0').classList.add('active');
+  for(var j=1;j<N;j++){var cj=document.getElementById('c'+j);if(cj)cj.classList.add('locked');}
+  document.getElementById('fin').classList.remove('on');
+  upd();window.scrollTo({top:0,behavior:'smooth'});
+  drawAll();
+}
+
+window.addEventListener('load',function(){drawAll();});
+window.addEventListener('resize',function(){drawAll();});
+upd();
+</script>
+</body>
+</html>
